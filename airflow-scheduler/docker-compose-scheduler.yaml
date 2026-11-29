@@ -1,0 +1,298 @@
+# =============================================================================
+# AIRFLOW DISTRIBUÍDO — MÁQUINA 1 (nó central / "cérebro")
+# =============================================================================
+#
+# Este arquivo sobe tudo o que é CENTRAL no Airflow distribuído. As tasks NÃO
+# rodam aqui: quem executa são os workers (pasta ../airflow-workers).
+#
+#   Serviço            Papel na arquitetura                         Acesso
+#   -----------------  -------------------------------------------  ---------------------
+#   postgres           Banco de metadados (DAGs, execuções, estados) porta 5432
+#   redis              Broker: a FILA onde ficam as tasks a executar porta 6379
+#   redis-commander    Tela para espiar o que está dentro do Redis   http://localhost:8081
+#   airflow-init       Prepara o banco e cria o usuário (roda 1 vez)  —
+#   airflow-webserver  Interface web do Airflow                     http://localhost:8080
+#   airflow-scheduler  Lê as DAGs e coloca as tasks na fila (Redis)  —
+#   airflow-triggerer  Cuida de tasks "deferrable" (assíncronas)     —
+#   airflow-flower     Tela para monitorar os workers do Celery      http://localhost:5555
+#
+# Caminho de uma task:
+#   scheduler ──(publica a task)──▶ redis ──(worker pega)──▶ worker executa
+#   worker ──(grava estado/resultado)──▶ postgres ◀──(lê e mostra)── webserver
+#
+# Como usar (dentro da pasta airflow-scheduler/):
+#   docker compose -f docker-compose-scheduler.yaml up -d     # sobe tudo
+#   docker compose -f docker-compose-scheduler.yaml ps        # confere o status
+#   docker compose -f docker-compose-scheduler.yaml down      # derruba tudo
+#   (o -f é obrigatório: o arquivo não tem o nome padrão docker-compose.yaml)
+#
+# Login na UI: usuário airflow / senha airflow (definidos no arquivo .env)
+# =============================================================================
+
+# Nome do projeto no Docker. Ele também dá nome à rede criada aqui:
+# "airflow-scheduler_airflow-net". Os workers entram nessa rede (veja o
+# docker-compose-workers.yaml), por isso este nome não deve ser alterado.
+name: airflow-scheduler
+
+# -----------------------------------------------------------------------------
+# BLOCO COMUM (âncora YAML)
+# -----------------------------------------------------------------------------
+# "&airflow-common" cria um bloco reutilizável. Cada serviço do Airflow abaixo
+# usa "<<: *airflow-common" para herdar tudo isto sem repetir o texto.
+# Webserver, scheduler, triggerer e flower usam a MESMA imagem e a MESMA
+# configuração; o que muda entre eles é só o "command".
+x-airflow-common: &airflow-common
+  image: apache/airflow:2.10.3
+
+  # Usuário que roda dentro do container (UID definido no .env, grupo 0 = root).
+  user: "${AIRFLOW_UID:-50000}:0"
+
+  # Carrega as variáveis do arquivo .env (fernet key, secret key, usuário da UI).
+  env_file:
+    - .env
+
+  # Toda variável AIRFLOW__SECAO__CHAVE substitui uma opção do airflow.cfg.
+  # Ex.: AIRFLOW__CORE__EXECUTOR = seção [core], opção executor.
+  environment:
+    # --- Executor ---
+    # CeleryExecutor: o scheduler NÃO executa as tasks; ele as envia para uma
+    # fila e os workers Celery (em outras máquinas/containers) as executam.
+    AIRFLOW__CORE__EXECUTOR: CeleryExecutor
+
+    # --- Banco de metadados ---
+    # Onde o Airflow guarda tudo: DAGs, execuções, estado de cada task, usuários.
+    # "postgres" é o nome do serviço abaixo (a rede do Docker resolve o nome).
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+
+    # --- Celery ---
+    # BROKER = a fila. O scheduler publica as tasks aqui e os workers as retiram.
+    AIRFLOW__CELERY__BROKER_URL: redis://redis:6379/0
+    # RESULT BACKEND = onde o Celery anota se a task deu certo ou errado.
+    AIRFLOW__CELERY__RESULT_BACKEND: db+postgresql://airflow:airflow@postgres:5432/airflow
+
+    # --- Comportamento geral ---
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"   # DAG nova começa pausada
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"                # não carrega as DAGs de exemplo
+    AIRFLOW__CORE__DEFAULT_TIMEZONE: America/Sao_Paulo
+    AIRFLOW__WEBSERVER__DEFAULT_UI_TIMEZONE: America/Sao_Paulo
+
+    # --- Logs ---
+    AIRFLOW__LOGGING__LOGGING_LEVEL: INFO
+
+  # Pastas do seu computador "espelhadas" dentro do container.
+  # Os workers montam ESTAS MESMAS pastas: todo mundo precisa enxergar o mesmo
+  # código de DAG e gravar os logs no mesmo lugar.
+  # Em máquinas separadas, elas seriam compartilhadas pela rede (ex.: NFS).
+  volumes:
+    - ./dags:/opt/airflow/dags         # código das DAGs
+    - ./logs:/opt/airflow/logs         # logs de cada task (a UI lê daqui)
+    - ./plugins:/opt/airflow/plugins   # plugins (vazio nesta aula)
+
+  # Só sobe depois que o banco e a fila estiverem prontos (healthy).
+  depends_on:
+    postgres:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+  networks:
+    - airflow-net
+
+# =============================================================================
+services:
+
+  # ---------------------------------------------------------------------------
+  # POSTGRES — banco de metadados do Airflow
+  # ---------------------------------------------------------------------------
+  # Guarda o estado de tudo: quais DAGs existem, cada execução, o estado de
+  # cada task (queued, running, success...) e qual worker a executou.
+  postgres:
+    image: postgres:13
+    # container_name fixo: os workers acham o banco pelo nome "airflow-postgres".
+    container_name: airflow-postgres
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    ports:
+      - "5432:5432"    # exposto para que workers em OUTRA máquina consigam conectar
+    volumes:
+      - postgres-data:/var/lib/postgresql/data   # dados sobrevivem a um "down"
+    # healthcheck: o Docker testa periodicamente se o serviço está pronto.
+    # Os outros serviços esperam este teste passar antes de subir.
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 10s
+      retries: 5
+      start_period: 10s
+    networks:
+      - airflow-net
+
+  # ---------------------------------------------------------------------------
+  # REDIS — o broker (a fila de tasks)
+  # ---------------------------------------------------------------------------
+  # O scheduler coloca cada task pronta para rodar numa lista chamada "default".
+  # Cada worker fica escutando essa lista: quando chega uma task, um deles pega.
+  # É assim que o trabalho se distribui entre os workers.
+  redis:
+    image: redis:7.2
+    # container_name fixo: os workers acham a fila pelo nome "airflow-redis".
+    container_name: airflow-redis
+    ports:
+      - "6379:6379"    # exposto para que workers em OUTRA máquina consigam conectar
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      retries: 5
+      start_period: 10s
+    networks:
+      - airflow-net
+
+  # ---------------------------------------------------------------------------
+  # REDIS COMMANDER — tela web para ver o conteúdo do Redis
+  # Acesse: http://localhost:8081
+  # ---------------------------------------------------------------------------
+  # Útil para enxergar a fila "default" enquanto há tasks esperando um worker.
+  redis-commander:
+    image: rediscommander/redis-commander:latest
+    container_name: airflow-redis-commander
+    environment:
+      REDIS_HOSTS: "local:redis:6379"   # formato apelido:host:porta
+    ports:
+      - "8081:8081"
+    depends_on:
+      redis:
+        condition: service_healthy
+    networks:
+      - airflow-net
+
+  # ---------------------------------------------------------------------------
+  # AIRFLOW INIT — preparação (roda uma vez e termina)
+  # ---------------------------------------------------------------------------
+  # 1) "airflow db migrate": cria/atualiza as tabelas do Airflow no Postgres.
+  # 2) "airflow users create": cria o usuário admin da interface web.
+  # Depois disso o container fica "Exited (0)", e é o esperado.
+  # Webserver, scheduler, triggerer e flower só sobem se ele terminar com sucesso.
+  airflow-init:
+    <<: *airflow-common
+    container_name: airflow-dist-init
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate
+        airflow users create \
+          --username ${_AIRFLOW_WWW_USER_USERNAME:-airflow} \
+          --password ${_AIRFLOW_WWW_USER_PASSWORD:-airflow} \
+          --firstname Admin \
+          --lastname User \
+          --role Admin \
+          --email admin@example.com
+    restart: "no"   # não reinicia: é uma tarefa de uma vez só
+
+  # ---------------------------------------------------------------------------
+  # WEBSERVER — interface web do Airflow
+  # Acesse: http://localhost:8080
+  # ---------------------------------------------------------------------------
+  # Mostra as DAGs, permite disparar execuções e ler os logs.
+  # Os dados vêm do Postgres. Para ler o log de uma task que ainda está
+  # rodando, o webserver pede o log direto ao worker (porta 8793); por isso
+  # todos precisam da mesma AIRFLOW__WEBSERVER__SECRET_KEY (arquivo .env).
+  airflow-webserver:
+    <<: *airflow-common
+    container_name: airflow-webserver
+    command: webserver
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  # ---------------------------------------------------------------------------
+  # SCHEDULER — o "maestro"
+  # ---------------------------------------------------------------------------
+  # Lê os arquivos da pasta dags/, decide quais tasks já podem rodar
+  # (dependências cumpridas) e as publica na fila do Redis.
+  # Com CeleryExecutor ele NÃO executa task nenhuma: só agenda e distribui.
+  airflow-scheduler:
+    <<: *airflow-common
+    container_name: airflow-scheduler
+    command: scheduler
+    # Pergunta ao próprio Airflow se o scheduler deste container está vivo.
+    # CMD-SHELL usa um shell, necessário para trocar $${HOSTNAME} pelo nome
+    # do container ($$ é o jeito de escrever um $ literal no docker-compose).
+    healthcheck:
+      test: ["CMD-SHELL", 'airflow jobs check --job-type SchedulerJob --hostname "$${HOSTNAME}"']
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+
+  # ---------------------------------------------------------------------------
+  # TRIGGERER — tasks assíncronas (deferrable operators)
+  # ---------------------------------------------------------------------------
+  # Algumas tasks podem "esperar" algo (um arquivo, um horário, uma API) sem
+  # ocupar a vaga de um worker; quem fica esperando por elas é o triggerer.
+  # As DAGs desta aula não usam esse recurso, mas ele faz parte da arquitetura.
+  airflow-triggerer:
+    <<: *airflow-common
+    container_name: airflow-triggerer
+    command: triggerer
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+
+  # ---------------------------------------------------------------------------
+  # FLOWER — painel dos workers Celery
+  # Acesse: http://localhost:5555
+  # ---------------------------------------------------------------------------
+  # Lista os workers conectados à fila (Online/Offline) e quantas tasks cada
+  # um processou. É a melhor tela para ver a distribuição acontecendo.
+  # Obs.: workers removidos continuam na lista como "Offline" até o Flower
+  # ser reiniciado.
+  airflow-flower:
+    <<: *airflow-common
+    container_name: airflow-flower
+    command: celery flower
+    ports:
+      - "5555:5555"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:5555/"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+
+# =============================================================================
+# VOLUMES — armazenamento gerenciado pelo Docker
+# =============================================================================
+# Os dados do Postgres ficam guardados aqui e sobrevivem a um "down".
+# Para apagar tudo e começar do zero: docker compose -f docker-compose-scheduler.yaml down -v
+volumes:
+  postgres-data:
+
+# =============================================================================
+# REDE
+# =============================================================================
+# Rede interna onde os containers se enxergam pelo nome (postgres, redis...).
+# O Docker a chama de "airflow-scheduler_airflow-net" (nome do projeto + nome
+# da rede). É nela que os workers entram.
+networks:
+  airflow-net:
+    driver: bridge

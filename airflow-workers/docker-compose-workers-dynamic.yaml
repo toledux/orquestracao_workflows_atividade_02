@@ -1,0 +1,72 @@
+name: airflow-workers
+
+# =============================================================================
+services:
+
+  # ---------------------------------------------------------------------------
+  # airflow-worker — modelo de worker, replicado com --scale
+  # ---------------------------------------------------------------------------
+  airflow-worker:
+    # MESMA imagem e versão do scheduler: o worker roda o mesmo Airflow.
+    image: apache/airflow:2.10.3
+
+    # Mesmas chaves do scheduler (fernet key e secret key). Os .env das duas
+    # pastas precisam ter os MESMOS valores.
+    env_file:
+      - .env
+
+    environment:
+      # --- Executor ---
+      # Igual ao do scheduler: todos precisam saber que o modo é Celery.
+      AIRFLOW__CORE__EXECUTOR: CeleryExecutor
+
+      # --- Onde estão o banco e a fila (Máquina 1) ---
+      # DEV: nomes dos containers do projeto airflow-scheduler (mesma rede Docker).
+      # PROD: troque "airflow-postgres" e "airflow-redis" pelo IP da Máquina 1.
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@airflow-postgres:5432/airflow
+      AIRFLOW__CELERY__RESULT_BACKEND: db+postgresql://airflow:airflow@airflow-postgres:5432/airflow
+      AIRFLOW__CELERY__BROKER_URL: redis://airflow-redis:6379/0
+
+      # --- Comportamento geral (igual ao scheduler) ---
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: America/Sao_Paulo
+      # Quantas tasks cada worker executa ao mesmo tempo (padrão: 16)
+      AIRFLOW__CELERY__WORKER_CONCURRENCY: 3
+
+    # Inicia o processo worker do Celery escutando a fila "default".
+    command: celery worker -q default
+
+    # As MESMAS pastas do scheduler: o worker precisa do código da DAG para
+    # executá-la e grava o log onde a UI vai procurar.
+    # PROD: seriam pastas compartilhadas pela rede (ex.: NFS) com a Máquina 1.
+    volumes:
+      - ../airflow-scheduler/dags:/opt/airflow/dags
+      - ../airflow-scheduler/logs:/opt/airflow/logs
+      - ../airflow-scheduler/plugins:/opt/airflow/plugins
+
+    # Confere se cada worker está vivo: manda um "ping" pelo Celery para ele mesmo.
+    # ($$ é o jeito de escrever um $ literal no docker-compose.)
+    healthcheck:
+      test:
+        - "CMD-SHELL"
+        - 'celery --app airflow.providers.celery.executors.celery_executor.app inspect ping -d "celery@$${HOSTNAME}"'
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+    # DEV: entra na rede criada pelo projeto airflow-scheduler.
+    # PROD: remova (os workers chegam à Máquina 1 pela rede física, via IP).
+    networks:
+      - scheduler-net
+
+# =============================================================================
+# REDE
+# =============================================================================
+# "external: true" = esta rede NÃO é criada aqui; ela já existe porque foi
+# criada pelo projeto airflow-scheduler. Por isso o scheduler sobe primeiro.
+networks:
+  scheduler-net:
+    external: true
+    name: airflow-scheduler_airflow-net

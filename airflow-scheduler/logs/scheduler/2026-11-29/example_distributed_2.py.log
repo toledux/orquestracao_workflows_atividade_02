@@ -1,0 +1,708 @@
+[2026-11-29T18:20:52.862+0000] {processor.py:186} INFO - Started process (PID=66) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:20:52.863+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:20:52.867+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:52.866+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:20:52.941+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:20:53.411+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.406+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.430+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.429+0000] {override.py:1911} INFO - Created Permission View: can read on DAG:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.445+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.444+0000] {override.py:1911} INFO - Created Permission View: can edit on DAG:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.460+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.460+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG Run:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.474+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.474+0000] {override.py:1911} INFO - Created Permission View: menu access on DAG Run:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.491+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.491+0000] {override.py:1911} INFO - Created Permission View: can read on DAG Run:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.506+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.506+0000] {override.py:1911} INFO - Created Permission View: can create on DAG Run:example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.508+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.508+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:20:53.531+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.531+0000] {dag.py:3262} INFO - Creating ORM DAG for example_distributed_celery_fixed_sleep
+[2026-11-29T18:20:53.533+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:20:53.533+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:20:53.584+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.733 seconds
+[2026-11-29T18:21:24.042+0000] {processor.py:186} INFO - Started process (PID=75) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:21:24.043+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:21:24.046+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:21:24.045+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:21:24.067+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:21:24.102+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:21:24.102+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:21:24.117+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:21:24.117+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:21:24.198+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.164 seconds
+[2026-11-29T18:21:54.509+0000] {processor.py:186} INFO - Started process (PID=78) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:21:54.510+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:21:54.514+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:21:54.513+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:21:54.549+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:21:54.575+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:21:54.575+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:21:54.587+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:21:54.586+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:21:54.685+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.184 seconds
+[2026-11-29T18:22:25.047+0000] {processor.py:186} INFO - Started process (PID=88) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:22:25.048+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:22:25.051+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:22:25.050+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:22:25.076+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:22:25.103+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:22:25.103+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:22:25.117+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:22:25.117+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:22:25.208+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.169 seconds
+[2026-11-29T18:22:55.526+0000] {processor.py:186} INFO - Started process (PID=98) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:22:55.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:22:55.531+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:22:55.530+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:22:55.556+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:22:55.582+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:22:55.582+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:22:55.594+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:22:55.593+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:22:55.688+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.170 seconds
+[2026-11-29T18:23:25.982+0000] {processor.py:186} INFO - Started process (PID=108) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:23:25.983+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:23:25.986+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:23:25.985+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:23:26.020+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:23:26.049+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:23:26.049+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:23:26.064+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:23:26.063+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:23:26.083+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.107 seconds
+[2026-11-29T18:23:56.508+0000] {processor.py:186} INFO - Started process (PID=118) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:23:56.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:23:56.512+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:23:56.512+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:23:56.537+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:23:56.566+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:23:56.565+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:23:56.579+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:23:56.579+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:23:56.599+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.097 seconds
+[2026-11-29T18:24:26.961+0000] {processor.py:186} INFO - Started process (PID=128) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:24:26.963+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:24:26.967+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:24:26.967+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:24:27.007+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:24:27.038+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:24:27.038+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:24:27.049+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:24:27.049+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:24:27.142+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.190 seconds
+[2026-11-29T18:24:57.446+0000] {processor.py:186} INFO - Started process (PID=138) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:24:57.448+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:24:57.452+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:24:57.452+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:24:57.496+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:24:57.524+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:24:57.523+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:24:57.535+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:24:57.535+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:24:57.554+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.121 seconds
+[2026-11-29T18:25:28.000+0000] {processor.py:186} INFO - Started process (PID=148) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:25:28.001+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:25:28.004+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:25:28.004+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:25:28.028+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:25:28.049+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:25:28.049+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:25:28.062+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:25:28.062+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:25:28.506+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.512 seconds
+[2026-11-29T18:25:59.096+0000] {processor.py:186} INFO - Started process (PID=158) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:25:59.098+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:25:59.102+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:25:59.102+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:25:59.144+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:25:59.176+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:25:59.176+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:25:59.345+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:25:59.345+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:25:59.364+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.285 seconds
+[2026-11-29T18:26:29.863+0000] {processor.py:186} INFO - Started process (PID=168) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:26:29.865+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:26:29.870+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:26:29.870+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:26:29.906+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:26:30.076+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:26:30.076+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:26:30.088+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:26:30.088+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:26:30.110+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.255 seconds
+[2026-11-29T18:27:00.419+0000] {processor.py:186} INFO - Started process (PID=178) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:27:00.421+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:27:00.423+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:27:00.423+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:27:00.451+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:27:00.481+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:27:00.481+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:27:00.493+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:27:00.492+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:27:00.583+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.171 seconds
+[2026-11-29T18:27:30.979+0000] {processor.py:186} INFO - Started process (PID=188) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:27:30.980+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:27:30.983+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:27:30.983+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:27:31.019+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:27:31.044+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:27:31.044+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:27:31.055+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:27:31.055+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:27:31.140+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.168 seconds
+[2026-11-29T18:28:01.471+0000] {processor.py:186} INFO - Started process (PID=198) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:28:01.473+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:28:01.476+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:28:01.476+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:28:01.520+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:28:01.577+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:28:01.577+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:28:01.589+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:28:01.589+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:28:01.752+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.290 seconds
+[2026-11-29T18:28:32.073+0000] {processor.py:186} INFO - Started process (PID=207) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:28:32.077+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:28:32.081+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:28:32.081+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:28:32.151+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:28:32.182+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:28:32.181+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:28:32.401+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:28:32.401+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:28:32.420+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.357 seconds
+[2026-11-29T18:29:02.649+0000] {processor.py:186} INFO - Started process (PID=210) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:29:02.651+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:29:02.656+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:29:02.656+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:29:02.695+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:29:02.852+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:29:02.852+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:29:02.867+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:29:02.867+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:29:02.958+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.321 seconds
+[2026-11-29T18:29:33.279+0000] {processor.py:186} INFO - Started process (PID=220) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:29:33.280+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:29:33.282+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:29:33.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:29:33.307+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:29:33.331+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:29:33.331+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:29:33.346+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:29:33.345+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:29:33.364+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.091 seconds
+[2026-11-29T18:30:03.707+0000] {processor.py:186} INFO - Started process (PID=230) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:30:03.708+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:30:03.710+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:30:03.710+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:30:03.732+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:30:03.754+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:30:03.754+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:30:03.766+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:30:03.766+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:30:03.784+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.082 seconds
+[2026-11-29T18:30:34.209+0000] {processor.py:186} INFO - Started process (PID=240) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:30:34.211+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:30:34.214+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:30:34.214+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:30:34.248+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:30:34.268+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:30:34.268+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:30:34.280+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:30:34.280+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:30:34.523+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.323 seconds
+[2026-11-29T18:31:04.814+0000] {processor.py:186} INFO - Started process (PID=250) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:31:04.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:31:04.818+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:31:04.818+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:31:04.856+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:31:04.881+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:31:04.881+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:31:05.033+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:31:05.033+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:31:05.051+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.257 seconds
+[2026-11-29T18:31:35.523+0000] {processor.py:186} INFO - Started process (PID=260) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:31:35.524+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:31:35.527+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:31:35.527+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:31:35.565+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:31:35.727+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:31:35.727+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:31:35.738+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:31:35.738+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:31:35.759+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.245 seconds
+[2026-11-29T18:32:05.976+0000] {processor.py:186} INFO - Started process (PID=270) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:32:05.978+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:32:05.982+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:32:05.981+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:32:06.022+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:32:06.046+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:32:06.046+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:32:06.056+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:32:06.056+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:32:06.106+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.140 seconds
+[2026-11-29T18:32:36.538+0000] {processor.py:186} INFO - Started process (PID=280) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:32:36.539+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:32:36.542+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:32:36.541+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:32:36.568+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:32:36.590+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:32:36.589+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:32:36.606+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:32:36.605+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:32:36.683+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.151 seconds
+[2026-11-29T18:42:13.518+0000] {processor.py:186} INFO - Started process (PID=290) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:42:13.520+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:42:13.523+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:42:13.522+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:42:13.570+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:42:13.603+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:42:13.603+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:42:13.622+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:42:13.622+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:42:13.784+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.272 seconds
+[2026-11-29T18:42:44.159+0000] {processor.py:186} INFO - Started process (PID=300) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:42:44.160+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:42:44.163+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:42:44.163+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:42:44.192+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:42:44.213+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:42:44.213+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:42:44.350+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:42:44.350+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:42:44.440+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.287 seconds
+[2026-11-29T18:43:14.680+0000] {processor.py:186} INFO - Started process (PID=309) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:43:14.681+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:43:14.684+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:43:14.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:43:14.704+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:43:14.896+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:43:14.896+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:43:14.911+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:43:14.911+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:43:14.931+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.255 seconds
+[2026-11-29T18:43:45.609+0000] {processor.py:186} INFO - Started process (PID=312) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:43:45.610+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:43:45.640+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:43:45.639+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:43:45.673+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:43:45.695+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:43:45.695+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:43:45.706+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:43:45.706+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:43:45.743+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.143 seconds
+[2026-11-29T18:44:16.094+0000] {processor.py:186} INFO - Started process (PID=322) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:44:16.095+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:44:16.098+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:44:16.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:44:16.125+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:44:16.149+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:44:16.149+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:44:16.159+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:44:16.159+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:44:16.175+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.086 seconds
+[2026-11-29T18:44:46.670+0000] {processor.py:186} INFO - Started process (PID=332) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:44:46.672+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:44:46.675+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:44:46.675+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:44:46.702+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:44:46.730+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:44:46.730+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:44:46.745+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:44:46.745+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:44:46.770+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.107 seconds
+[2026-11-29T18:45:17.105+0000] {processor.py:186} INFO - Started process (PID=342) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:45:17.106+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:45:17.109+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:45:17.109+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:45:17.132+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:45:17.158+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:45:17.158+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:45:17.179+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:45:17.179+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:45:17.206+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.107 seconds
+[2026-11-29T18:45:47.625+0000] {processor.py:186} INFO - Started process (PID=352) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:45:47.627+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:45:47.629+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:45:47.629+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:45:47.657+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:45:47.685+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:45:47.684+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:45:47.696+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:45:47.696+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:45:47.719+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.099 seconds
+[2026-11-29T18:46:18.137+0000] {processor.py:186} INFO - Started process (PID=362) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:46:18.138+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:46:18.141+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:46:18.141+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:46:18.169+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:46:18.193+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:46:18.193+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:46:18.204+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:46:18.204+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:46:18.288+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.163 seconds
+[2026-11-29T18:46:48.569+0000] {processor.py:186} INFO - Started process (PID=372) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:46:48.570+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:46:48.573+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:46:48.572+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:46:48.610+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:46:48.637+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:46:48.637+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:46:48.654+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:46:48.654+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:46:48.735+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.173 seconds
+[2026-11-29T18:47:19.337+0000] {processor.py:186} INFO - Started process (PID=382) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:47:19.339+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:47:19.345+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:47:19.344+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:47:19.405+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:47:19.444+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:47:19.444+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:47:19.460+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:47:19.460+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:47:19.549+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.227 seconds
+[2026-11-29T18:47:49.860+0000] {processor.py:186} INFO - Started process (PID=392) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:47:49.863+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:47:49.870+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:47:49.869+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:47:49.939+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:47:50.001+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:47:50.001+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:47:50.019+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:47:50.019+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:47:50.113+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.269 seconds
+[2026-11-29T18:48:20.404+0000] {processor.py:186} INFO - Started process (PID=402) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:48:20.407+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:48:20.412+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:48:20.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:48:20.443+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:48:20.474+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:48:20.474+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:48:20.490+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:48:20.489+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:48:20.573+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.177 seconds
+[2026-11-29T18:48:50.954+0000] {processor.py:186} INFO - Started process (PID=418) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:48:50.955+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:48:50.959+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:48:50.958+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:48:50.984+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:48:51.011+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:48:51.011+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:48:51.025+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:48:51.024+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:48:51.124+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.176 seconds
+[2026-11-29T18:49:21.408+0000] {processor.py:186} INFO - Started process (PID=427) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:49:21.409+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:49:21.411+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:49:21.411+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:49:21.437+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:49:21.463+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:49:21.463+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:49:21.477+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:49:21.477+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:49:21.545+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.145 seconds
+[2026-11-29T18:49:52.027+0000] {processor.py:186} INFO - Started process (PID=430) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:49:52.028+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:49:52.031+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:49:52.030+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:49:52.059+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:49:52.085+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:49:52.085+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:49:52.098+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:49:52.098+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:49:52.121+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.099 seconds
+[2026-11-29T18:50:22.428+0000] {processor.py:186} INFO - Started process (PID=440) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:50:22.429+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:50:22.432+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:50:22.432+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:50:22.461+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:50:22.493+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:50:22.493+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:50:22.509+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:50:22.509+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:50:22.530+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.108 seconds
+[2026-11-29T18:50:52.987+0000] {processor.py:186} INFO - Started process (PID=449) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:50:52.988+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:50:52.991+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:50:52.990+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:50:53.023+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:50:53.047+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:50:53.047+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:50:53.058+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:50:53.058+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:50:53.117+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.136 seconds
+[2026-11-29T18:51:23.430+0000] {processor.py:186} INFO - Started process (PID=459) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:51:23.432+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:51:23.436+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:51:23.435+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:51:23.471+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:51:23.507+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:51:23.507+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:51:23.525+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:51:23.525+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:51:23.592+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.172 seconds
+[2026-11-29T18:51:53.940+0000] {processor.py:186} INFO - Started process (PID=469) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:51:53.941+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:51:53.943+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:51:53.943+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:51:53.967+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:51:53.994+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:51:53.994+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:51:54.008+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:51:54.008+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:51:54.092+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.158 seconds
+[2026-11-29T18:52:24.564+0000] {processor.py:186} INFO - Started process (PID=479) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:52:24.567+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:52:24.571+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:52:24.571+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:52:24.639+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:52:24.691+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:52:24.690+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:52:24.712+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:52:24.712+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:52:24.736+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.181 seconds
+[2026-11-29T18:52:55.188+0000] {processor.py:186} INFO - Started process (PID=489) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:52:55.189+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:52:55.192+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:52:55.192+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:52:55.223+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:52:55.246+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:52:55.246+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:52:55.259+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:52:55.259+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:52:55.351+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.170 seconds
+[2026-11-29T18:53:25.664+0000] {processor.py:186} INFO - Started process (PID=498) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:53:25.666+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:53:25.670+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:53:25.669+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:53:25.700+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:53:25.724+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:53:25.723+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:53:25.737+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:53:25.737+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:53:25.823+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.173 seconds
+[2026-11-29T18:53:56.229+0000] {processor.py:186} INFO - Started process (PID=508) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:53:56.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:53:56.235+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:53:56.235+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:53:56.271+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:53:56.299+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:53:56.299+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:53:56.313+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:53:56.313+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:53:56.404+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.180 seconds
+[2026-11-29T18:54:26.663+0000] {processor.py:186} INFO - Started process (PID=518) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:54:26.665+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:54:26.667+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:54:26.667+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:54:26.700+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:54:26.726+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:54:26.725+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:54:26.736+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:54:26.736+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:54:26.754+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.098 seconds
+[2026-11-29T18:54:57.169+0000] {processor.py:186} INFO - Started process (PID=528) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:54:57.170+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:54:57.173+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:54:57.173+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:54:57.205+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:54:57.231+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:54:57.231+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:54:57.243+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:54:57.243+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:54:57.262+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.098 seconds
+[2026-11-29T18:55:27.645+0000] {processor.py:186} INFO - Started process (PID=537) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:55:27.646+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:55:27.649+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:55:27.649+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:55:27.676+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:55:27.702+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:55:27.701+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:55:27.718+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:55:27.717+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:55:27.742+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.101 seconds
+[2026-11-29T18:55:58.138+0000] {processor.py:186} INFO - Started process (PID=547) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:55:58.141+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:55:58.144+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:55:58.144+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:55:58.184+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:55:58.209+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:55:58.209+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:55:58.221+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:55:58.221+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:55:58.241+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.113 seconds
+[2026-11-29T18:56:28.927+0000] {processor.py:186} INFO - Started process (PID=556) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:56:28.929+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:56:28.935+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:56:28.933+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:56:28.972+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:56:29.002+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:56:29.001+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:56:29.018+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:56:29.017+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:56:29.060+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.148 seconds
+[2026-11-29T18:56:59.348+0000] {processor.py:186} INFO - Started process (PID=559) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:56:59.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:56:59.353+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:56:59.353+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:56:59.386+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:56:59.416+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:56:59.416+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:56:59.436+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:56:59.436+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:56:59.530+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.190 seconds
+[2026-11-29T18:57:30.001+0000] {processor.py:186} INFO - Started process (PID=575) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:57:30.002+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:57:30.005+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:57:30.004+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:57:30.031+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:57:30.054+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:57:30.054+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:57:30.066+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:57:30.066+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:57:30.154+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.157 seconds
+[2026-11-29T18:58:00.471+0000] {processor.py:186} INFO - Started process (PID=585) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:58:00.501+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:58:00.504+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:58:00.503+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:58:00.532+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:58:00.561+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:58:00.561+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:58:00.574+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:58:00.574+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:58:00.593+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.128 seconds
+[2026-11-29T18:58:31.016+0000] {processor.py:186} INFO - Started process (PID=594) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:58:31.017+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:58:31.020+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:58:31.020+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:58:31.054+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:58:31.077+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:58:31.077+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:58:31.091+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:58:31.090+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:58:31.177+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.171 seconds
+[2026-11-29T18:59:01.402+0000] {processor.py:186} INFO - Started process (PID=604) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:59:01.403+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:59:01.405+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:59:01.405+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:59:01.426+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:59:01.450+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:59:01.450+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:59:01.462+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:59:01.462+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:59:01.546+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.151 seconds
+[2026-11-29T18:59:31.947+0000] {processor.py:186} INFO - Started process (PID=613) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:59:31.948+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T18:59:31.951+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:59:31.950+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:59:31.988+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T18:59:32.017+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:59:32.016+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T18:59:32.030+0000] {logging_mixin.py:190} INFO - [2026-11-29T18:59:32.029+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T18:59:32.107+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.168 seconds
+[2026-11-29T19:00:02.379+0000] {processor.py:186} INFO - Started process (PID=622) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:00:02.381+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:00:02.384+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:00:02.383+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:00:02.409+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:00:02.434+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:00:02.434+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:00:02.447+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:00:02.447+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:00:02.470+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.099 seconds
+[2026-11-29T19:00:32.868+0000] {processor.py:186} INFO - Started process (PID=632) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:00:32.869+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:00:32.872+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:00:32.871+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:00:32.900+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:00:32.929+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:00:32.929+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:00:32.947+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:00:32.947+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:00:33.030+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.171 seconds
+[2026-11-29T19:01:03.377+0000] {processor.py:186} INFO - Started process (PID=642) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:01:03.378+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:01:03.380+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:01:03.380+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:01:03.406+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:01:03.437+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:01:03.437+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:01:03.450+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:01:03.450+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:01:03.480+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.109 seconds
+[2026-11-29T19:01:33.760+0000] {processor.py:186} INFO - Started process (PID=652) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:01:33.767+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:01:33.785+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:01:33.785+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:01:33.832+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:01:33.863+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:01:33.863+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:01:33.875+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:01:33.875+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:01:33.897+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.141 seconds
+[2026-11-29T19:02:04.231+0000] {processor.py:186} INFO - Started process (PID=668) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:02:04.233+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:02:04.236+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:02:04.235+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:02:04.261+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:02:04.293+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:02:04.292+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:02:04.307+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:02:04.307+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:02:04.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.104 seconds
+[2026-11-29T19:02:34.912+0000] {processor.py:186} INFO - Started process (PID=678) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:02:34.913+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:02:34.916+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:02:34.916+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:02:34.946+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:02:34.973+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:02:34.972+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:02:34.985+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:02:34.985+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:02:35.004+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.097 seconds
+[2026-11-29T19:03:05.379+0000] {processor.py:186} INFO - Started process (PID=688) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:03:05.381+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:03:05.387+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:03:05.386+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:03:05.443+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:03:05.500+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:03:05.499+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:03:05.524+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:03:05.524+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:03:05.568+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.202 seconds
+[2026-11-29T19:03:35.813+0000] {processor.py:186} INFO - Started process (PID=697) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:03:35.814+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:03:35.817+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:03:35.816+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:03:35.841+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:03:35.871+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:03:35.871+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:03:35.889+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:03:35.888+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:03:35.922+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.116 seconds
+[2026-11-29T19:04:06.301+0000] {processor.py:186} INFO - Started process (PID=700) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:04:06.302+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:04:06.306+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:04:06.305+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:04:06.332+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:04:06.362+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:04:06.361+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:04:06.376+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:04:06.376+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:04:06.454+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.163 seconds
+[2026-11-29T19:04:36.758+0000] {processor.py:186} INFO - Started process (PID=710) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:04:36.759+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:04:36.762+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:04:36.762+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:04:36.809+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:04:36.833+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:04:36.832+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:04:36.848+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:04:36.848+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:04:36.920+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.170 seconds
+[2026-11-29T19:05:07.187+0000] {processor.py:186} INFO - Started process (PID=720) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:05:07.188+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:05:07.191+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:05:07.190+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:05:07.218+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:05:07.248+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:05:07.247+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:05:07.262+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:05:07.262+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:05:07.283+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.104 seconds
+[2026-11-29T19:05:37.683+0000] {processor.py:186} INFO - Started process (PID=730) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:05:37.684+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:05:37.686+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:05:37.686+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:05:37.705+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:05:37.726+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:05:37.726+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:05:37.739+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:05:37.739+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:05:37.758+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.080 seconds
+[2026-11-29T19:06:08.094+0000] {processor.py:186} INFO - Started process (PID=740) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:06:08.095+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:06:08.098+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:06:08.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:06:08.124+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:06:08.146+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:06:08.146+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:06:08.161+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:06:08.161+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:06:08.254+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.166 seconds
+[2026-11-29T19:06:38.560+0000] {processor.py:186} INFO - Started process (PID=750) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:06:38.562+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:06:38.565+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:06:38.564+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:06:38.592+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:06:38.628+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:06:38.628+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:06:38.671+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:06:38.671+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:06:38.694+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.140 seconds
+[2026-11-29T19:07:09.065+0000] {processor.py:186} INFO - Started process (PID=760) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:07:09.067+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:07:09.069+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:07:09.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:07:09.097+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:07:09.125+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:07:09.124+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:07:09.139+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:07:09.139+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:07:09.182+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.124 seconds
+[2026-11-29T19:07:39.827+0000] {processor.py:186} INFO - Started process (PID=770) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:07:39.829+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:07:39.834+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:07:39.833+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:07:40.012+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:07:40.056+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:07:40.055+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:07:40.078+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:07:40.078+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:07:40.109+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.289 seconds
+[2026-11-29T19:08:10.624+0000] {processor.py:186} INFO - Started process (PID=780) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:08:10.625+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:08:10.629+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:08:10.628+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:08:10.668+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:08:10.694+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:08:10.694+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:08:10.709+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:08:10.708+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:08:10.796+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.182 seconds
+[2026-11-29T19:08:41.081+0000] {processor.py:186} INFO - Started process (PID=791) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:08:41.082+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:08:41.084+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:08:41.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:08:41.115+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:08:41.136+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:08:41.136+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:08:41.146+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:08:41.146+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:08:41.241+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.167 seconds
+[2026-11-29T19:09:11.646+0000] {processor.py:186} INFO - Started process (PID=801) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:09:11.648+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:09:11.653+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:09:11.652+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:09:11.702+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:09:11.732+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:09:11.732+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:09:11.752+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:09:11.752+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:09:11.795+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.157 seconds
+[2026-11-29T19:09:42.244+0000] {processor.py:186} INFO - Started process (PID=811) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:09:42.246+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:09:42.248+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:09:42.248+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:09:42.275+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:09:42.299+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:09:42.298+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:09:42.310+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:09:42.310+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:09:42.330+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.090 seconds
+[2026-11-29T19:10:12.697+0000] {processor.py:186} INFO - Started process (PID=820) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:10:12.698+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:10:12.701+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:10:12.701+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:10:12.726+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:10:12.748+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:10:12.748+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:10:12.759+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:10:12.759+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:10:12.793+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.102 seconds
+[2026-11-29T19:10:43.153+0000] {processor.py:186} INFO - Started process (PID=830) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:10:43.155+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:10:43.158+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:10:43.157+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:10:43.186+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:10:43.212+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:10:43.211+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:10:43.224+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:10:43.223+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:10:43.278+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.130 seconds
+[2026-11-29T19:11:15.028+0000] {processor.py:186} INFO - Started process (PID=839) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:11:15.053+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:11:15.071+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:11:15.071+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:11:15.324+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:11:15.384+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:11:15.384+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:11:15.410+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:11:15.410+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:11:15.479+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.462 seconds
+[2026-11-29T19:27:32.254+0000] {processor.py:186} INFO - Started process (PID=842) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:27:32.257+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:27:32.263+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:27:32.262+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:27:32.314+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:27:32.348+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:27:32.348+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:27:32.364+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:27:32.364+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:27:32.394+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.150 seconds
+[2026-11-29T19:28:04.360+0000] {processor.py:186} INFO - Started process (PID=852) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:28:04.373+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:28:04.386+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:28:04.385+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:28:04.910+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:28:04.959+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:28:04.959+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:28:04.988+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:28:04.988+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:28:05.080+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.726 seconds
+[2026-11-29T19:28:35.760+0000] {processor.py:186} INFO - Started process (PID=861) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:28:35.762+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:28:35.764+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:28:35.764+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:28:35.802+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:28:35.826+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:28:35.826+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:28:35.840+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:28:35.840+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:28:35.869+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.114 seconds
+[2026-11-29T19:29:06.318+0000] {processor.py:186} INFO - Started process (PID=864) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:29:06.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:29:06.326+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:29:06.325+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:29:06.352+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:29:06.388+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:29:06.388+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:29:06.406+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:29:06.406+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:29:06.516+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.206 seconds
+[2026-11-29T19:29:36.826+0000] {processor.py:186} INFO - Started process (PID=874) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:29:36.828+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:29:36.833+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:29:36.832+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:29:36.878+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:29:36.905+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:29:36.905+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:29:36.916+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:29:36.916+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:29:36.934+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.121 seconds
+[2026-11-29T19:30:07.387+0000] {processor.py:186} INFO - Started process (PID=884) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:30:07.388+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:30:07.392+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:30:07.392+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:30:07.441+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:30:07.468+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:30:07.468+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:30:07.479+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:30:07.478+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:30:07.500+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.118 seconds
+[2026-11-29T19:30:37.841+0000] {processor.py:186} INFO - Started process (PID=894) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:30:37.842+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:30:37.845+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:30:37.844+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:30:37.870+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:30:37.896+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:30:37.895+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:30:37.909+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:30:37.909+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:30:37.965+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.130 seconds
+[2026-11-29T19:31:08.301+0000] {processor.py:186} INFO - Started process (PID=904) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:31:08.302+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:31:08.304+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:31:08.304+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:31:08.330+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:31:08.358+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:31:08.358+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:31:08.374+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:31:08.374+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:31:08.397+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.103 seconds
+[2026-11-29T19:31:38.860+0000] {processor.py:186} INFO - Started process (PID=914) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:31:38.861+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:31:38.863+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:31:38.863+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:31:38.894+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:31:38.924+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:31:38.924+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:31:38.940+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:31:38.939+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:31:38.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.108 seconds
+[2026-11-29T19:32:09.372+0000] {processor.py:186} INFO - Started process (PID=924) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:32:09.373+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:32:09.375+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:32:09.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:32:09.408+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:32:09.433+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:32:09.432+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:32:09.445+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:32:09.445+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:32:09.506+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.139 seconds
+[2026-11-29T19:32:39.797+0000] {processor.py:186} INFO - Started process (PID=934) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:32:39.799+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:32:39.801+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:32:39.801+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:32:39.836+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:32:39.862+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:32:39.862+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:32:39.884+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:32:39.884+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:32:39.912+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.121 seconds
+[2026-11-29T19:33:10.319+0000] {processor.py:186} INFO - Started process (PID=944) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:33:10.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:33:10.323+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:33:10.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:33:10.347+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:33:10.370+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:33:10.370+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:33:10.385+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:33:10.385+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:33:10.472+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.159 seconds
+[2026-11-29T19:33:40.723+0000] {processor.py:186} INFO - Started process (PID=954) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:33:40.724+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:33:40.726+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:33:40.726+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:33:40.755+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:33:40.779+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:33:40.778+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:33:40.789+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:33:40.789+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:33:40.875+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.157 seconds
+[2026-11-29T19:34:11.254+0000] {processor.py:186} INFO - Started process (PID=964) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:34:11.255+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:34:11.259+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:34:11.258+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:34:11.296+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:34:11.329+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:34:11.328+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:34:11.343+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:34:11.343+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:34:11.420+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.174 seconds
+[2026-11-29T19:34:41.740+0000] {processor.py:186} INFO - Started process (PID=974) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:34:41.742+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:34:41.745+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:34:41.744+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:34:41.768+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:34:41.796+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:34:41.796+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:34:41.810+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:34:41.810+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:34:41.831+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.097 seconds
+[2026-11-29T19:35:12.363+0000] {processor.py:186} INFO - Started process (PID=984) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:35:12.365+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:35:12.367+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:35:12.367+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:35:12.392+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:35:12.417+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:35:12.417+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:35:12.428+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:35:12.428+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:35:12.513+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.154 seconds
+[2026-11-29T19:35:42.819+0000] {processor.py:186} INFO - Started process (PID=993) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:35:42.821+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:35:42.825+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:35:42.824+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:35:42.869+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:35:42.898+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:35:42.898+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:35:42.911+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:35:42.911+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:35:42.930+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.118 seconds
+[2026-11-29T19:36:13.379+0000] {processor.py:186} INFO - Started process (PID=996) to work on /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:36:13.380+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/example_distributed_2.py for tasks to queue
+[2026-11-29T19:36:13.386+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:36:13.385+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:36:13.417+0000] {processor.py:925} INFO - DAG(s) 'example_distributed_celery_fixed_sleep' retrieved from /opt/airflow/dags/example_distributed_2.py
+[2026-11-29T19:36:13.455+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:36:13.455+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-29T19:36:13.479+0000] {logging_mixin.py:190} INFO - [2026-11-29T19:36:13.478+0000] {dag.py:4180} INFO - Setting next_dagrun for example_distributed_celery_fixed_sleep to None, run_after=None
+[2026-11-29T19:36:13.566+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/example_distributed_2.py took 0.195 seconds

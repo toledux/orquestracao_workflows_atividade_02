@@ -1,0 +1,22 @@
+[2026-11-29T18:57:19.885+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-11-29T18:57:19.900+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: example_distributed_celery.task_d manual__2026-11-29T18:57:12.790903+00:00 [queued]>
+[2026-11-29T18:57:19.908+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: example_distributed_celery.task_d manual__2026-11-29T18:57:12.790903+00:00 [queued]>
+[2026-11-29T18:57:19.908+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2026-11-29T18:57:19.920+0000] {taskinstance.py:2889} INFO - Executing <Task(_PythonDecoratedOperator): task_d> on 2026-11-29 18:57:12.790903+00:00
+[2026-11-29T18:57:19.924+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=77) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-11-29T18:57:19.925+0000] {standard_task_runner.py:72} INFO - Started process 78 to run task
+[2026-11-29T18:57:19.926+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'example_distributed_celery', 'task_d', 'manual__2026-11-29T18:57:12.790903+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/example_distributed.py', '--cfg-path', '/tmp/tmpvru_8oo8']
+[2026-11-29T18:57:19.927+0000] {standard_task_runner.py:105} INFO - Job 12: Subtask task_d
+[2026-11-29T18:57:19.968+0000] {task_command.py:467} INFO - Running <TaskInstance: example_distributed_celery.task_d manual__2026-11-29T18:57:12.790903+00:00 [running]> on host 156cad7f7a75
+[2026-11-29T18:57:20.035+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='example_distributed_celery' AIRFLOW_CTX_TASK_ID='task_d' AIRFLOW_CTX_EXECUTION_DATE='2026-11-29T18:57:12.790903+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-29T18:57:12.790903+00:00'
+[2026-11-29T18:57:20.036+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-11-29T18:57:20.038+0000] {logging_mixin.py:190} INFO - [TASK_D] Executando no worker: 156cad7f7a75
+[2026-11-29T18:57:23.040+0000] {logging_mixin.py:190} INFO - [TASK_D] Concluída no worker: 156cad7f7a75
+[2026-11-29T18:57:23.042+0000] {python.py:240} INFO - Done. Returned value was: 156cad7f7a75
+[2026-11-29T18:57:23.089+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-11-29T18:57:23.091+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=example_distributed_celery, task_id=task_d, run_id=manual__2026-11-29T18:57:12.790903+00:00, execution_date=20261129T185712, start_date=20261129T185719, end_date=20261129T185723
+[2026-11-29T18:57:23.146+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-11-29T18:57:23.183+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-11-29T18:57:23.186+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

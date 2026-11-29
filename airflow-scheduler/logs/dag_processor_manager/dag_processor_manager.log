@@ -1,0 +1,1022 @@
+[2026-11-29T18:20:52.580+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-11-29T18:20:52.581+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-11-29T18:20:52.582+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-11-29T18:20:52.583+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:20:52.641+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:20:52.862+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/example_distributed.py       65  0.06s             0           0                                                   0
+/opt/airflow/dags/example_distributed_2.py     66  0.03s             0           0                                                   0
+================================================================================
+[2026-11-29T18:21:22.981+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.82s           2026-11-29T18:20:53                      43
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.78s           2026-11-29T18:20:53                      43
+================================================================================
+[2026-11-29T18:21:53.413+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.20s           2026-11-29T18:21:24                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T18:21:24                      10
+================================================================================
+[2026-11-29T18:22:23.954+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.24s           2026-11-29T18:21:54                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.23s           2026-11-29T18:21:54                      10
+================================================================================
+[2026-11-29T18:22:54.428+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:22:25                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T18:22:25                      10
+================================================================================
+[2026-11-29T18:23:24.928+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.24s           2026-11-29T18:22:55                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T18:22:55                      10
+================================================================================
+[2026-11-29T18:23:55.458+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.14s           2026-11-29T18:23:26                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:23:26                      10
+================================================================================
+[2026-11-29T18:24:25.868+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.13s           2026-11-29T18:23:56                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.12s           2026-11-29T18:23:56                      10
+================================================================================
+[2026-11-29T18:24:56.324+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.25s           2026-11-29T18:24:27                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.24s           2026-11-29T18:24:27                      10
+================================================================================
+[2026-11-29T18:25:26.918+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.19s           2026-11-29T18:24:57                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.17s           2026-11-29T18:24:57                      10
+================================================================================
+[2026-11-29T18:25:52.808+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:25:52.898+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:25:56.981+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.58s           2026-11-29T18:25:28                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.54s           2026-11-29T18:25:28                      10
+================================================================================
+[2026-11-29T18:26:27.762+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.33s           2026-11-29T18:25:59                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.32s           2026-11-29T18:25:59                      10
+================================================================================
+[2026-11-29T18:26:58.318+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.31s           2026-11-29T18:26:30                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.29s           2026-11-29T18:26:30                      10
+================================================================================
+[2026-11-29T18:27:28.867+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:27:00                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T18:27:00                      10
+================================================================================
+[2026-11-29T18:27:59.341+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.25s           2026-11-29T18:27:31                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T18:27:31                      10
+================================================================================
+[2026-11-29T18:28:29.962+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.37s           2026-11-29T18:28:01                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.33s           2026-11-29T18:28:01                      10
+================================================================================
+[2026-11-29T18:29:00.539+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.41s           2026-11-29T18:28:32                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.40s           2026-11-29T18:28:32                      10
+================================================================================
+[2026-11-29T18:29:31.183+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.40s           2026-11-29T18:29:02                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.37s           2026-11-29T18:29:02                      10
+================================================================================
+[2026-11-29T18:30:01.649+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.13s           2026-11-29T18:29:33                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.11s           2026-11-29T18:29:33                      10
+================================================================================
+[2026-11-29T18:30:32.094+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.11s           2026-11-29T18:30:03                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.11s           2026-11-29T18:30:03                      10
+================================================================================
+[2026-11-29T18:30:53.446+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:30:53.540+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:31:02.692+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.40s           2026-11-29T18:30:34                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.37s           2026-11-29T18:30:34                      10
+================================================================================
+[2026-11-29T18:31:33.420+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.31s           2026-11-29T18:31:05                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.29s           2026-11-29T18:31:05                      10
+================================================================================
+[2026-11-29T18:32:03.882+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.30s           2026-11-29T18:31:35                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.28s           2026-11-29T18:31:35                      10
+================================================================================
+[2026-11-29T18:32:34.467+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.20s           2026-11-29T18:32:06                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.17s           2026-11-29T18:32:06                      10
+================================================================================
+[2026-11-29T18:42:13.295+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:42:13.407+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:42:18.864+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.33s           2026-11-29T18:42:13                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.31s           2026-11-29T18:42:13                      10
+================================================================================
+[2026-11-29T18:42:49.337+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.37s           2026-11-29T18:42:44                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.35s           2026-11-29T18:42:44                      10
+================================================================================
+[2026-11-29T18:43:19.989+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.28s           2026-11-29T18:43:14                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.28s           2026-11-29T18:43:14                      10
+================================================================================
+[2026-11-29T18:43:50.658+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.19s           2026-11-29T18:43:45                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.17s           2026-11-29T18:43:45                      10
+================================================================================
+[2026-11-29T18:44:21.223+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.12s           2026-11-29T18:44:16                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.11s           2026-11-29T18:44:16                      10
+================================================================================
+[2026-11-29T18:44:51.732+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.16s           2026-11-29T18:44:46                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:44:46                      10
+================================================================================
+[2026-11-29T18:45:22.267+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.13s           2026-11-29T18:45:17                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:45:17                      10
+================================================================================
+[2026-11-29T18:45:52.691+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.14s           2026-11-29T18:45:47                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.12s           2026-11-29T18:45:47                      10
+================================================================================
+[2026-11-29T18:46:23.205+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:46:18                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T18:46:18                      10
+================================================================================
+[2026-11-29T18:46:53.677+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T18:46:48                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T18:46:48                      10
+================================================================================
+[2026-11-29T18:47:13.358+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:47:13.485+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:47:24.362+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.30s           2026-11-29T18:47:19                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.30s           2026-11-29T18:47:19                      10
+================================================================================
+[2026-11-29T18:47:55.041+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.37s           2026-11-29T18:47:50                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.34s           2026-11-29T18:47:50                      10
+================================================================================
+[2026-11-29T18:48:25.574+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T18:48:20                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T18:48:20                      10
+================================================================================
+[2026-11-29T18:48:56.006+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T18:48:51                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T18:48:51                      10
+================================================================================
+[2026-11-29T18:49:26.603+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:49:21                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.18s           2026-11-29T18:49:21                      10
+================================================================================
+[2026-11-29T18:49:57.089+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.16s           2026-11-29T18:49:52                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:49:52                      10
+================================================================================
+[2026-11-29T18:50:27.593+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.13s           2026-11-29T18:50:22                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:50:22                      10
+================================================================================
+[2026-11-29T18:50:58.048+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.19s           2026-11-29T18:50:53                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.17s           2026-11-29T18:50:53                      10
+================================================================================
+[2026-11-29T18:51:28.577+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.21s           2026-11-29T18:51:23                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T18:51:23                      10
+================================================================================
+[2026-11-29T18:51:59.008+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.21s           2026-11-29T18:51:54                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T18:51:54                      10
+================================================================================
+[2026-11-29T18:52:14.188+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:52:14.229+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:52:29.612+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.24s           2026-11-29T18:52:24                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T18:52:24                      10
+================================================================================
+[2026-11-29T18:53:00.253+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:52:55                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T18:52:55                      10
+================================================================================
+[2026-11-29T18:53:30.854+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.24s           2026-11-29T18:53:25                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T18:53:25                      10
+================================================================================
+[2026-11-29T18:54:01.290+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:53:56                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T18:53:56                      10
+================================================================================
+[2026-11-29T18:54:31.691+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T18:54:26                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:54:26                      10
+================================================================================
+[2026-11-29T18:55:02.230+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T18:54:57                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.12s           2026-11-29T18:54:57                      10
+================================================================================
+[2026-11-29T18:55:32.702+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T18:55:27                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T18:55:27                      10
+================================================================================
+[2026-11-29T18:56:03.346+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.17s           2026-11-29T18:55:58                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T18:55:58                      10
+================================================================================
+[2026-11-29T18:56:33.984+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.21s           2026-11-29T18:56:29                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T18:56:29                      10
+================================================================================
+[2026-11-29T18:57:04.496+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.25s           2026-11-29T18:56:59                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.23s           2026-11-29T18:56:59                      10
+================================================================================
+[2026-11-29T18:57:14.613+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T18:57:14.712+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T18:57:35.059+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.20s           2026-11-29T18:57:30                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T18:57:30                      10
+================================================================================
+[2026-11-29T18:58:05.618+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.17s           2026-11-29T18:58:00                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T18:58:00                      10
+================================================================================
+[2026-11-29T18:58:36.071+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T18:58:31                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T18:58:31                      10
+================================================================================
+[2026-11-29T18:59:06.589+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.18s           2026-11-29T18:59:01                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.17s           2026-11-29T18:59:01                      10
+================================================================================
+[2026-11-29T18:59:36.998+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T18:59:32                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T18:59:32                      10
+================================================================================
+[2026-11-29T19:00:07.525+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T19:00:02                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T19:00:02                      10
+================================================================================
+[2026-11-29T19:00:37.929+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.21s           2026-11-29T19:00:33                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T19:00:33                      10
+================================================================================
+[2026-11-29T19:01:08.445+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.16s           2026-11-29T19:01:03                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.14s           2026-11-29T19:01:03                      10
+================================================================================
+[2026-11-29T19:01:38.863+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.17s           2026-11-29T19:01:33                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.17s           2026-11-29T19:01:33                      10
+================================================================================
+[2026-11-29T19:02:09.384+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.13s           2026-11-29T19:02:04                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T19:02:04                      10
+================================================================================
+[2026-11-29T19:02:15.469+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T19:02:15.572+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T19:02:39.954+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.13s           2026-11-29T19:02:35                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.12s           2026-11-29T19:02:35                      10
+================================================================================
+[2026-11-29T19:03:10.423+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.27s           2026-11-29T19:03:05                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.24s           2026-11-29T19:03:05                      10
+================================================================================
+[2026-11-29T19:03:40.848+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.16s           2026-11-29T19:03:35                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.14s           2026-11-29T19:03:35                      10
+================================================================================
+[2026-11-29T19:04:11.367+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T19:04:06                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T19:04:06                      10
+================================================================================
+[2026-11-29T19:04:41.844+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T19:04:36                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T19:04:36                      10
+================================================================================
+[2026-11-29T19:05:12.352+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.12s           2026-11-29T19:05:07                      10
+/opt/airflow/dags/example_distributed.py                             1           0  0.12s           2026-11-29T19:05:07                      10
+================================================================================
+[2026-11-29T19:05:42.731+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.11s           2026-11-29T19:05:37                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.11s           2026-11-29T19:05:37                      10
+================================================================================
+[2026-11-29T19:06:13.149+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T19:06:08                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.20s           2026-11-29T19:06:08                      10
+================================================================================
+[2026-11-29T19:06:43.679+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.20s           2026-11-29T19:06:38                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.18s           2026-11-29T19:06:38                      10
+================================================================================
+[2026-11-29T19:07:14.130+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.16s           2026-11-29T19:07:09                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T19:07:09                      10
+================================================================================
+[2026-11-29T19:07:16.153+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T19:07:16.224+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T19:07:44.168+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.41s           2026-11-29T19:07:40                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.32s           2026-11-29T19:07:40                      10
+================================================================================
+[2026-11-29T19:08:14.670+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.27s           2026-11-29T19:08:10                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T19:08:10                      10
+================================================================================
+[2026-11-29T19:08:45.227+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.23s           2026-11-29T19:08:41                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T19:08:41                      10
+================================================================================
+[2026-11-29T19:09:15.883+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.28s           2026-11-29T19:09:11                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T19:09:11                      10
+================================================================================
+[2026-11-29T19:09:46.296+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.12s           2026-11-29T19:09:42                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.11s           2026-11-29T19:09:42                      10
+================================================================================
+[2026-11-29T19:10:16.751+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.16s           2026-11-29T19:10:12                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.14s           2026-11-29T19:10:12                      10
+================================================================================
+[2026-11-29T19:10:47.204+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.17s           2026-11-29T19:10:43                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T19:10:43                      10
+================================================================================
+[2026-11-29T19:11:17.756+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  1.49s           2026-11-29T19:11:15                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.76s           2026-11-29T19:11:15                      10
+================================================================================
+[2026-11-29T19:27:31.742+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T19:27:32.111+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T19:28:01.215+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.21s           2026-11-29T19:27:32                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T19:27:32                      10
+================================================================================
+[2026-11-29T19:28:31.639+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  1.12s           2026-11-29T19:28:05                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.88s           2026-11-29T19:28:05                      10
+================================================================================
+[2026-11-29T19:29:02.230+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T19:28:35                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T19:28:35                      10
+================================================================================
+[2026-11-29T19:29:32.681+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.26s           2026-11-29T19:29:06                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.23s           2026-11-29T19:29:06                      10
+================================================================================
+[2026-11-29T19:30:03.252+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.18s           2026-11-29T19:29:36                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.16s           2026-11-29T19:29:36                      10
+================================================================================
+[2026-11-29T19:30:33.724+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.17s           2026-11-29T19:30:07                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T19:30:07                      10
+================================================================================
+[2026-11-29T19:31:04.204+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.18s           2026-11-29T19:30:37                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.16s           2026-11-29T19:30:37                      10
+================================================================================
+[2026-11-29T19:31:34.722+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.12s           2026-11-29T19:31:08                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.12s           2026-11-29T19:31:08                      10
+================================================================================
+[2026-11-29T19:32:05.276+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T19:31:38                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.14s           2026-11-29T19:31:38                      10
+================================================================================
+[2026-11-29T19:32:31.753+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T19:32:31.841+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-11-29T19:32:35.677+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.18s           2026-11-29T19:32:09                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.16s           2026-11-29T19:32:09                      10
+================================================================================
+[2026-11-29T19:33:06.226+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T19:32:39                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T19:32:39                      10
+================================================================================
+[2026-11-29T19:33:36.595+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.20s           2026-11-29T19:33:10                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T19:33:10                      10
+================================================================================
+[2026-11-29T19:34:07.105+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.22s           2026-11-29T19:33:40                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.19s           2026-11-29T19:33:40                      10
+================================================================================
+[2026-11-29T19:34:37.601+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.24s           2026-11-29T19:34:11                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.21s           2026-11-29T19:34:11                      10
+================================================================================
+[2026-11-29T19:35:08.216+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.15s           2026-11-29T19:34:41                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.13s           2026-11-29T19:34:41                      10
+================================================================================
+[2026-11-29T19:35:38.679+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.21s           2026-11-29T19:35:12                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.18s           2026-11-29T19:35:12                      10
+================================================================================
+[2026-11-29T19:36:09.267+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.17s           2026-11-29T19:35:42                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.15s           2026-11-29T19:35:42                      10
+================================================================================
+[2026-11-29T19:36:39.732+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                             1           0  0.24s           2026-11-29T19:36:13                      10
+/opt/airflow/dags/example_distributed_2.py                           1           0  0.22s           2026-11-29T19:36:13                      10
+================================================================================
+[2026-11-29T19:36:41.903+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
+[2026-11-29T20:02:06.556+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-11-29T20:02:06.557+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-11-29T20:02:06.558+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-11-29T20:02:06.559+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T20:02:06.610+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-11-29T20:02:06.717+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/example_distributed.py     57  0.02s             0           0                                                   0
+================================================================================
+[2026-11-29T20:02:37.007+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                           1           0  0.35s           2026-11-29T20:02:07                      43
+================================================================================
+[2026-11-29T20:03:07.644+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py     75  0.00s             1           0  0.24s           2026-11-29T20:02:37                      10
+================================================================================
+[2026-11-29T20:03:37.961+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py     84  0.00s             1           0  0.24s           2026-11-29T20:03:07                      10
+================================================================================
+[2026-11-29T20:04:08.303+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py     93  0.00s             1           0  0.20s           2026-11-29T20:03:38                      10
+================================================================================
+[2026-11-29T20:04:38.820+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py    102  0.01s             1           0  0.23s           2026-11-29T20:04:08                      10
+================================================================================
+[2026-11-29T20:05:09.150+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py    111  0.00s             1           0  0.21s           2026-11-29T20:04:39                      10
+================================================================================
+[2026-11-29T20:05:39.642+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py    120  0.00s             1           0  0.23s           2026-11-29T20:05:09                      10
+================================================================================
+[2026-11-29T20:06:10.004+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py    129  0.01s             1           0  0.13s           2026-11-29T20:05:39                      10
+================================================================================
+[2026-11-29T20:06:40.407+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py    138  0.01s             1           0  0.24s           2026-11-29T20:06:10                      10
+================================================================================
+[2026-11-29T20:07:06.794+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-11-29T20:07:06.852+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-11-29T20:07:10.917+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/example_distributed.py                           1           0  0.54s           2026-11-29T20:06:40                      10
+================================================================================
+[2026-11-29T20:07:29.314+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
