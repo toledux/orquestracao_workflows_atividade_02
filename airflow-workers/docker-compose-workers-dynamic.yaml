@@ -42,7 +42,7 @@ services:
     # PROD: seriam pastas compartilhadas pela rede (ex.: NFS) com a Máquina 1.
     volumes:
       - ../airflow-scheduler/dags:/opt/airflow/dags
-      - ../airflow-scheduler/logs:/opt/airflow/logs
+      - ../airflow-scheduler/logs:/workspace/airflow-scheduler/logs
       - ../airflow-scheduler/plugins:/opt/airflow/plugins
 
     # Confere se cada worker está vivo: manda um "ping" pelo Celery para ele mesmo.
@@ -60,7 +60,6 @@ services:
     # PROD: remova (os workers chegam à Máquina 1 pela rede física, via IP).
     networks:
       - scheduler-net
-
 # =============================================================================
 # REDE
 # =============================================================================
